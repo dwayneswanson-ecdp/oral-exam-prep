@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Préparation à l'examen oral — Ascencia Business School</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#1a1a1a;background:#f9f9f7;min-height:100vh}
+.page{max-width:720px;margin:0 auto;padding:2.5rem 1.5rem 4rem}
+.header{border-bottom:1px solid #e5e5e0;padding-bottom:1.5rem;margin-bottom:2rem}
+.school{font-size:12px;color:#888;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.06em}
+h1{font-size:24px;font-weight:600;margin-bottom:6px;color:#111}
+.page-subtitle{font-size:15px;color:#666;margin-bottom:1.25rem;line-height:1.5}
+.intro{font-size:14px;line-height:1.8;color:#444;background:#fff;border:1px solid #e5e5e0;border-radius:12px;padding:1.25rem 1.5rem;border-left:3px solid #4a90d9}
+.section{margin-bottom:2rem}
+.section-title{font-size:17px;font-weight:600;margin-bottom:1rem;display:flex;align-items:center;gap:8px;color:#111}
+.section-title i{font-size:19px;color:#888}
+.card{background:#fff;border:1px solid #e5e5e0;border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:12px}
+.timeline{display:flex;flex-direction:column}
+.tl-item{display:flex;gap:16px}
+.tl-left{display:flex;flex-direction:column;align-items:center;width:32px;flex-shrink:0}
+.tl-dot{width:30px;height:30px;border-radius:50%;background:#f0f0eb;border:1px solid #d5d5cc;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#555;flex-shrink:0;z-index:1}
+.tl-line{width:1px;background:#e5e5e0;flex:1;margin:4px 0}
+.tl-content{padding-bottom:1.5rem;padding-top:4px}
+.tl-label{font-size:14px;font-weight:600;margin-bottom:4px;color:#111}
+.tl-desc{font-size:13px;color:#666;line-height:1.6}
+.criteria-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.crit-card{background:#f6f6f3;border-radius:10px;padding:1rem;display:flex;gap:10px;align-items:flex-start}
+.crit-card i{font-size:18px;color:#888;flex-shrink:0;margin-top:1px}
+.crit-label{font-size:13px;font-weight:600;margin-bottom:3px;color:#111}
+.crit-desc{font-size:12px;color:#666;line-height:1.5}
+.steps{display:flex;flex-direction:column;gap:12px}
+.step{display:flex;gap:12px;align-items:flex-start}
+.step-num{width:26px;height:26px;border-radius:50%;background:#f0f0eb;border:1px solid #d5d5cc;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#555;flex-shrink:0;margin-top:1px}
+.step-num.blue{background:#eaf3fb;border-color:#b5d4f4;color:#185fa5}
+.step-text{font-size:14px;line-height:1.7;color:#333}
+.step-text strong{font-weight:600;color:#111}
+.tip{background:#eaf3fb;border-left:3px solid #4a90d9;border-radius:0 10px 10px 0;padding:0.875rem 1rem;margin-bottom:1rem;font-size:13px;color:#1a5a96;line-height:1.7}
+.nav-tabs{display:flex;gap:2px;margin-bottom:2rem;border-bottom:1px solid #e5e5e0}
+.nav-tab{font-size:14px;padding:8px 16px;cursor:pointer;border-bottom:2px solid transparent;color:#888;background:none;border-top:none;border-left:none;border-right:none;margin-bottom:-1px;font-weight:500;transition:color 0.15s}
+.nav-tab:hover{color:#444}
+.nav-tab.active{color:#111;border-bottom-color:#111;font-weight:600}
+.tab-content{display:none}
+.tab-content.active{display:block}
+.carousel{border:1px solid #e5e5e0;border-radius:12px;overflow:hidden;background:#fff}
+.carousel-track{display:flex;transition:transform 0.3s ease}
+.carousel-slide{min-width:100%;padding:1.75rem}
+.slide-school{font-size:11px;color:#aaa;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.05em}
+.slide-title{font-size:20px;font-weight:700;line-height:1.3;margin-bottom:2px;color:#111}
+.slide-subtitle{font-size:16px;color:#555;margin-bottom:1.25rem;font-weight:400}
+.slide-divider{height:1px;background:#e5e5e0;margin-bottom:1.25rem}
+.slide-body{font-size:13.5px;line-height:1.85;color:#333}
+.slide-body p{margin-bottom:1rem}
+.slide-body p:last-child{margin-bottom:0}
+.slide-sources{font-size:11px;color:#aaa;line-height:1.6;margin-top:1.25rem;padding-top:1rem;border-top:1px solid #e5e5e0;font-style:italic}
+.carousel-nav{display:flex;align-items:center;justify-content:space-between;padding:0.875rem 1.25rem;border-top:1px solid #e5e5e0;background:#f6f6f3}
+.carousel-btn{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:7px 14px;border:1px solid #d5d5cc;border-radius:8px;cursor:pointer;background:#fff;color:#333;font-weight:500;transition:background 0.15s}
+.carousel-btn:hover{background:#f0f0eb}
+.carousel-btn:disabled{opacity:0.35;cursor:default;pointer-events:none}
+.carousel-dots{display:flex;gap:6px;align-items:center}
+.dot{width:7px;height:7px;border-radius:50%;background:#d5d5cc;transition:background 0.2s,transform 0.2s;cursor:pointer}
+.dot.active{background:#111;transform:scale(1.2)}
+.section-divider{height:1px;background:#e5e5e0;margin:2rem 0}
+.sim-box{background:#fff;border:1px solid #e5e5e0;border-radius:12px;padding:1.5rem}
+.sim-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1.25rem}
+.sim-phase-title{font-size:14px;font-weight:600;margin-bottom:8px;color:#111}
+.phase-bar{display:flex;gap:6px}
+.phase-seg{flex:1;height:5px;border-radius:3px;background:#e5e5e0;transition:background 0.3s}
+.phase-seg.active{background:#4a90d9}
+.phase-seg.done{background:#4aaa6a}
+.timer-display{font-size:32px;font-weight:700;font-family:'SF Mono','Fira Mono',monospace;text-align:right;color:#111;letter-spacing:0.02em}
+.timer-label{font-size:11px;color:#aaa;text-align:right;margin-top:2px}
+.q-area{background:#f6f6f3;border-radius:10px;padding:1.125rem;margin-bottom:1.25rem}
+.q-label{font-size:11px;color:#aaa;margin-bottom:6px;text-transform:uppercase;letter-spacing:0.05em;font-weight:600}
+.q-text{font-size:14px;line-height:1.7;color:#333}
+.sim-controls{display:flex;gap:8px;flex-wrap:wrap}
+.sim-btn{display:inline-flex;align-items:center;gap:7px;font-size:13px;padding:9px 16px;border:1px solid #d5d5cc;border-radius:8px;cursor:pointer;background:#fff;color:#333;font-weight:500;transition:background 0.15s}
+.sim-btn:hover{background:#f0f0eb}
+.sim-btn.primary{border-color:#4a90d9;color:#185fa5;background:#eaf3fb}
+.sim-btn.primary:hover{background:#d8eaf8}
+.checklist-section{margin-top:2rem}
+.progress-bar-wrap{height:5px;background:#e5e5e0;border-radius:3px;margin-bottom:1.25rem;overflow:hidden}
+.progress-bar{height:5px;border-radius:3px;background:#4a90d9;transition:width 0.35s ease}
+.checklist{display:flex;flex-direction:column;gap:8px}
+.check-item{display:flex;gap:12px;align-items:center;padding:10px 14px;border:1px solid #e5e5e0;border-radius:10px;cursor:pointer;font-size:13.5px;line-height:1.5;background:#fff;transition:background 0.15s,border-color 0.15s;user-select:none}
+.check-item:hover{background:#f6f6f3}
+.check-item.checked{border-color:#4aaa6a;background:#f0faf4}
+.check-item.checked .chk-icon{color:#4aaa6a}
+.check-item.checked .chk-text{color:#1a6b3a}
+.chk-icon{font-size:17px;color:#ccc;flex-shrink:0;transition:color 0.15s}
+@media(max-width:600px){
+  .criteria-grid{grid-template-columns:1fr}
+  .timer-display{font-size:26px}
+  .carousel-slide{padding:1.25rem}
+  .slide-title{font-size:17px}
+  .slide-subtitle{font-size:14px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <p class="school">Ascencia Business School</p>
+    <h1>Préparation à l'examen oral</h1>
+    <p class="page-subtitle">Tout ce qu'il faut savoir pour réussir votre présentation en anglais</p>
+    <div class="intro">
+      Vous approchez de la dernière étape de votre parcours cette année — l'examen oral en anglais. Cette page a été conçue pour vous donner tout ce dont vous avez besoin pour vous préparer avec confiance : le format de l'examen, une stratégie claire pour aborder le texte, et des outils pour vous entraîner dans les conditions réelles. Prenez le temps de bien lire chaque section. Vous avez toutes les clés en main pour réussir.
+    </div>
+  </div>
+
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="switchTab('format',this)">Le format</button>
+    <button class="nav-tab" onclick="switchTab('strategie',this)">Stratégie</button>
+    <button class="nav-tab" onclick="switchTab('pratique',this)">Pratique</button>
+  </div>
+
+  <!-- TAB 1: LE FORMAT -->
+  <div id="tab-format" class="tab-content active">
+    <div class="section">
+      <div class="section-title"><i class="ti ti-clock"></i>Déroulement — 30 minutes au total</div>
+      <div class="card">
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-left"><div class="tl-dot">1</div><div class="tl-line"></div></div>
+            <div class="tl-content">
+              <div class="tl-label">Réception du texte &amp; préparation — 15 min</div>
+              <div class="tl-desc">Vous recevez un texte en anglais sur un sujet business. Vous disposez de 15 minutes pour lire, analyser et préparer votre intervention. Aucune interruption pendant cette phase.</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-left"><div class="tl-dot">2</div></div>
+            <div class="tl-content">
+              <div class="tl-label">Discussion avec le jury — 15 min</div>
+              <div class="tl-desc">Le jury vous demande d'abord ce que vous avez compris du texte. Vous présentez vos points principaux, puis le jury vous pose des questions pour approfondir votre analyse.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title"><i class="ti ti-target"></i>Ce que le jury évalue</div>
+      <div class="criteria-grid">
+        <div class="crit-card"><i class="ti ti-messages"></i><div><div class="crit-label">Aisance à l'oral</div><div class="crit-desc">Parlez clairement et naturellement, sans longues pauses</div></div></div>
+        <div class="crit-card"><i class="ti ti-list"></i><div><div class="crit-label">Structure</div><div class="crit-desc">Idées organisées, discours clair du début à la fin</div></div></div>
+        <div class="crit-card"><i class="ti ti-book"></i><div><div class="crit-label">Vocabulaire métier</div><div class="crit-desc">Utilisez les termes appropriés à votre domaine</div></div></div>
+        <div class="crit-card"><i class="ti ti-pencil"></i><div><div class="crit-label">Grammaire</div><div class="crit-desc">Clarté avant tout — pas besoin de phrases complexes</div></div></div>
+        <div class="crit-card"><i class="ti ti-brain"></i><div><div class="crit-label">Compréhension</div><div class="crit-desc">Montrez que vous avez réellement compris le texte</div></div></div>
+        <div class="crit-card"><i class="ti ti-shield"></i><div><div class="crit-label">Défense des idées</div><div class="crit-desc">Répondez aux questions avec assurance et professionnalisme</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 2: STRATÉGIE -->
+  <div id="tab-strategie" class="tab-content">
+    <div class="section">
+      <div class="section-title"><i class="ti ti-route"></i>Comment utiliser vos 15 minutes</div>
+      <div class="tip">L'objectif n'est pas de tout mémoriser — c'est de comprendre l'essentiel et d'en parler naturellement.</div>
+      <div class="card">
+        <div class="steps">
+          <div class="step"><div class="step-num">1</div><div class="step-text"><strong>Lecture approfondie</strong> — Lisez le texte attentivement du début à la fin. L'objectif est de saisir le sens global avant d'analyser les détails.</div></div>
+          <div class="step"><div class="step-num">2</div><div class="step-text"><strong>Identifiez la structure</strong> — Repérez comment le texte est organisé : introduction, développement, conclusion. Comprendre la structure vous aide à restituer les idées clairement.</div></div>
+          <div class="step"><div class="step-num">3</div><div class="step-text"><strong>Trouvez les éléments clés</strong> — Identifiez le sujet du texte, ce que l'auteur argumente (la thèse), et le ou les contre-arguments présentés.</div></div>
+          <div class="step"><div class="step-num">4</div><div class="step-text"><strong>Formulez votre opinion</strong> — Que pensez-vous de l'argument ? Appuyez votre position avec un exemple tiré de votre expérience personnelle en tant que consommateur, ou de votre expérience professionnelle. Un exemple concret rend votre discours plus convaincant.</div></div>
+          <div class="step"><div class="step-num">5</div><div class="step-text"><strong>Préparez-vous à défendre vos idées</strong> — Le jury peut vous challenger. Anticipez les questions et sachez justifier votre point de vue.</div></div>
+          <div class="step"><div class="step-num">6</div><div class="step-text"><strong>S'il vous reste du temps</strong> — Passez mentalement en revue les grandes idées. Concentrez-vous sur les points essentiels — ne vous perdez pas dans les détails.</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="section-title"><i class="ti ti-layout-list"></i>Ce que vous devez être capable de dire</div>
+      <div class="card">
+        <div class="steps">
+          <div class="step"><div class="step-num blue">A</div><div class="step-text"><strong>Le sujet</strong> — De quoi parle ce texte en une ou deux phrases ?</div></div>
+          <div class="step"><div class="step-num blue">B</div><div class="step-text"><strong>L'argument</strong> — Quelle est la thèse défendue par l'auteur ?</div></div>
+          <div class="step"><div class="step-num blue">C</div><div class="step-text"><strong>Le contre-argument</strong> — Quelles objections ou limites sont soulevées dans le texte ?</div></div>
+          <div class="step"><div class="step-num blue">D</div><div class="step-text"><strong>Votre opinion</strong> — Que pensez-vous ? Illustrez avec un exemple personnel ou professionnel.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 3: PRATIQUE -->
+  <div id="tab-pratique" class="tab-content">
+    <div class="section">
+      <div class="section-title"><i class="ti ti-file-text"></i>Textes d'entraînement</div>
+      <p style="font-size:13px;color:#888;margin-bottom:1rem;line-height:1.6">Trois textes de niveau B2/C1. Utilisez les flèches pour naviguer. Lisez le texte, puis lancez le simulateur ci-dessous.</p>
+      <div class="carousel">
+        <div class="carousel-track" id="carousel-track">
+
+          <div class="carousel-slide">
+            <div class="slide-school">Ascencia Business School — English Oral Exam</div>
+            <div class="slide-title">Working From Anywhere:</div>
+            <div class="slide-subtitle">The Hybrid Work Debate</div>
+            <div class="slide-divider"></div>
+            <div class="slide-body">
+              <p>In the years following the Covid-19 pandemic, the organisation of work has been fundamentally rethought. Millions of employees who were forced to work remotely discovered that productivity did not necessarily require a physical office. Employers, in turn, began to question assumptions that had shaped workplace design for decades. The result is what many now call the "hybrid work model" — an arrangement in which employees split their time between home and the office — and it has become one of the most contested issues in contemporary business management.</p>
+              <p>The evidence in favour of flexibility is substantial. A 2024 randomised controlled trial conducted by Stanford economist Nicholas Bloom and published in the journal Nature, involving over 1,600 employees at a major technology firm, found that hybrid arrangements neither damaged individual performance nor reduced promotion rates compared to full office attendance. A 2025 McKinsey analysis further suggested that hybrid workforces are approximately five percent more productive than those working either fully remotely or entirely on-site. For employees, the benefits extend beyond output: surveys consistently show that flexible arrangements improve work-life balance, reduce burnout, and increase overall job satisfaction.</p>
+              <p>Yet the picture is more complicated than these figures suggest. A growing body of research points to significant costs associated with reduced in-person collaboration. A 2023 study published in the Journal of Political Economy found that remote workers at a large technology services company increased their total working hours by roughly thirty percent, including a substantial rise in after-hours activity — raising questions about long-term sustainability rather than genuine productivity gains. Meanwhile, a KPMG survey of 1,300 chief executives found that eighty-three percent anticipated a full return to the office within three years, reflecting deep scepticism among senior leaders about the long-term viability of distributed teams.</p>
+              <p>The debate therefore reveals a fundamental tension at the heart of modern management: between the measurable preferences of employees and the less easily quantified value of in-person culture, mentorship, and spontaneous collaboration. Companies that resolve this tension thoughtfully — designing hybrid policies around roles, teams, and outcomes rather than applying blanket rules — are likely to retain talent and maintain performance in an increasingly competitive labour market. The future of work is not simply a question of where people sit. It is a question of how organisations build trust, accountability, and cohesion across distance.</p>
+            </div>
+            <div class="slide-sources">Adapted from: Bloom, N. et al. (2024). Nature, 630. / McKinsey &amp; Company (2025). Superagency in the Workplace. / KPMG (2024). Global CEO Outlook Survey.</div>
+          </div>
+
+          <div class="carousel-slide">
+            <div class="slide-school">Ascencia Business School — English Oral Exam</div>
+            <div class="slide-title">Machines and Managers:</div>
+            <div class="slide-subtitle">Artificial Intelligence and the Future of Work</div>
+            <div class="slide-divider"></div>
+            <div class="slide-body">
+              <p>Few technological developments in recent history have prompted as much debate as the rapid integration of artificial intelligence into professional environments. Once associated primarily with industrial automation, AI has now entered the domain of knowledge work — drafting communications, analysing data, generating code, and supporting decision-making across virtually every sector of the economy. The central question for business leaders and employees alike is no longer whether AI will transform the workplace, but how far that transformation will go, and who will benefit from it.</p>
+              <p>The scale of the shift is already significant. According to McKinsey research, the proportion of employees using AI tools at work rose from thirty percent in 2023 to seventy-six percent by 2025 — a pace of adoption with few historical precedents. Goldman Sachs estimates that AI could automate tasks currently performed by the equivalent of three hundred million full-time workers globally, while the World Economic Forum projects that, by 2030, one hundred and seventy million new roles will be created even as ninety-two million existing positions are displaced — a net gain, but one that masks deep structural disruption. McKinsey further estimates that AI could unlock four point four trillion dollars in additional productivity value from corporate use cases alone.</p>
+              <p>Critics, however, warn that these aggregate projections conceal significant inequalities in who bears the costs of transition. Early-career workers appear particularly exposed: a 2025 McKinsey survey found that fifty-one percent of organisations reported that generative AI was reducing their need for entry-level roles. Data from the US Bureau of Labor Statistics shows that unemployment among recent university graduates rose from 3.25 percent in 2019 to 4.59 percent in 2025, a trend that researchers at MIT partially attribute to AI-driven task displacement in entry-level positions. The risk is that the productivity gains of AI accumulate at the top of organisations while the adjustment costs fall disproportionately on those least equipped to absorb them.</p>
+              <p>For companies, the strategic challenge is therefore not simply to deploy AI efficiently, but to manage the human consequences of that deployment responsibly. Organisations that invest in reskilling, redesign roles around human-AI collaboration, and maintain transparency about how automation decisions are made will be better positioned to earn employee trust and sustain long-term performance. Artificial intelligence is not inherently a threat to the workforce — but only if the businesses that adopt it choose to treat it as a tool for augmentation rather than a mechanism for replacement.</p>
+            </div>
+            <div class="slide-sources">Adapted from: McKinsey &amp; Company (2025). / Goldman Sachs Global Investment Research (2025). / World Economic Forum (2025). Future of Jobs Report.</div>
+          </div>
+
+          <div class="carousel-slide">
+            <div class="slide-school">Ascencia Business School — English Oral Exam</div>
+            <div class="slide-title">Bringing It Back Home:</div>
+            <div class="slide-subtitle">The Rise of Reshoring and Supply Chain Resilience</div>
+            <div class="slide-divider"></div>
+            <div class="slide-body">
+              <p>For much of the late twentieth century, the logic of global supply chains seemed unassailable. By sourcing components and manufacturing from lower-cost countries — particularly in Asia — multinational companies were able to reduce production costs significantly and deliver goods to consumers at prices that domestic manufacturing could not match. Offshoring became not merely a strategy but an orthodoxy. In recent years, however, that orthodoxy has been increasingly questioned, as a series of disruptions has exposed the fragility of supply chains built on the assumption of an uninterrupted global order.</p>
+              <p>The shift is already measurable. According to data compiled by Bloomberg, mentions of reshoring, nearshoring, and onshoring in US corporate earnings calls doubled year-on-year from 2022 onwards. The Reshoring Initiative reported that in 2024, US companies announced more than 244,000 jobs linked to reshoring and foreign direct investment, pushing the cumulative total since 2010 past two million positions. The semiconductor sector alone attracted approximately one hundred billion dollars in capital investment between late 2024 and early 2025, driven in part by incentives under the US CHIPS Act. For many businesses, the decision to bring production closer to home is no longer driven purely by cost, but by resilience: a McKinsey survey found that eighty-two percent of global supply chain leaders reported their operations had been affected by new tariffs in 2025.</p>
+              <p>The transition is not without significant obstacles. A 2024 Deloitte study identified a domestic manufacturing labour gap of 1.9 million workers in the United States — a figure projected to reach 3.8 million over the following decade. Reshoring at scale requires not only capital investment and infrastructure, but a workforce with skills that decades of offshoring have allowed to atrophy. Furthermore, the cost advantages of domestic or near-shore production remain, in many sectors, considerably inferior to those achievable through Asian supply chains, meaning that reshoring decisions frequently involve a direct trade-off between resilience and short-term profitability.</p>
+              <p>For business leaders, navigating this trade-off requires a strategic rather than reactive approach. Companies that treat supply chain redesign as a long-term investment in adaptability — rather than a short-term response to tariff pressure — are better placed to absorb future shocks and maintain competitive advantage. In a global economy increasingly shaped by geopolitical uncertainty, the ability to build robust, flexible supply networks may prove as important a source of value as the cost efficiencies that offshoring once delivered.</p>
+            </div>
+            <div class="slide-sources">Adapted from: Bloomberg Intelligence (2024). / Reshoring Initiative (2024). / McKinsey &amp; Company (2025). / Deloitte (2024).</div>
+          </div>
+
+        </div>
+        <div class="carousel-nav">
+          <button class="carousel-btn" id="prev-btn" onclick="moveCarousel(-1)" disabled><i class="ti ti-arrow-left"></i> Précédent</button>
+          <div class="carousel-dots">
+            <div class="dot active" id="dot-0" onclick="goToSlide(0)"></div>
+            <div class="dot" id="dot-1" onclick="goToSlide(1)"></div>
+            <div class="dot" id="dot-2" onclick="goToSlide(2)"></div>
+          </div>
+          <button class="carousel-btn" id="next-btn" onclick="moveCarousel(1)">Suivant <i class="ti ti-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <div class="section">
+      <div class="section-title"><i class="ti ti-player-play"></i>Simulateur</div>
+      <p style="font-size:13px;color:#888;margin-bottom:1rem;line-height:1.6">Lisez le texte ci-dessus, puis lancez le simulateur. La phase 1 chronomètre votre préparation. La phase 2 simule la discussion avec le jury.</p>
+      <div class="sim-box">
+        <div class="sim-header">
+          <div style="flex:1;margin-right:1.5rem">
+            <div class="sim-phase-title" id="sim-title">Prêt(e) à commencer ?</div>
+            <div class="phase-bar">
+              <div class="phase-seg" id="ph1"></div>
+              <div class="phase-seg" id="ph2"></div>
+            </div>
+          </div>
+          <div>
+            <div class="timer-display" id="timer-display">––:––</div>
+            <div class="timer-label" id="timer-label">minuteur</div>
+          </div>
+        </div>
+        <div class="q-area" id="sim-content">
+          <div class="q-label">Instructions</div>
+          <div class="q-text">Choisissez un texte ci-dessus, puis appuyez sur Lancer. Phase 1 : 15 minutes de lecture et préparation. Phase 2 : 15 minutes de discussion avec le jury.</div>
+        </div>
+        <div class="sim-controls" id="sim-controls">
+          <button class="sim-btn primary" onclick="startSim()"><i class="ti ti-player-play"></i> Lancer la simulation</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="checklist-section" id="checklist-section" style="display:none">
+      <div class="section-title"><i class="ti ti-checklist"></i>Auto-évaluation</div>
+      <p style="font-size:13px;color:#888;margin-bottom:1rem;line-height:1.6">Cochez les points que vous avez réussi à couvrir.</p>
+      <div class="progress-bar-wrap"><div class="progress-bar" id="check-progress" style="width:0%"></div></div>
+      <div class="checklist">
+        <div class="check-item" onclick="toggleCheck(this)"><i class="ti ti-circle chk-icon"></i><span class="chk-text">J'ai expliqué le sujet du texte en une ou deux phrases claires</span></div>
+        <div class="check-item" onclick="toggleCheck(this)"><i class="ti ti-circle chk-icon"></i><span class="chk-text">J'ai identifié et reformulé la thèse principale de l'auteur</span></div>
+        <div class="check-item" onclick="toggleCheck(this)"><i class="ti ti-circle chk-icon"></i><span class="chk-text">J'ai présenté au moins un contre-argument soulevé dans le texte</span></div>
+        <div class="check-item" onclick="toggleCheck(this)"><i class="ti ti-circle chk-icon"></i><span class="chk-text">J'ai donné mon opinion personnelle et l'ai justifiée</span></div>
+        <div class="check-item" onclick="toggleCheck(this)"><i class="ti ti-circle chk-icon"></i><span class="chk-text">J'ai utilisé un exemple tiré de mon expérience personnelle ou professionnelle</span></div>
+        <div class="check-item" onclick="toggleCheck(this)"><i class="ti ti-circle chk-icon"></i><span class="chk-text">J'ai défendu mon point de vue face aux questions du jury</span></div>
+        <div class="check-item" onclick="toggleCheck(this)"><i class="ti ti-circle chk-icon"></i><span class="chk-text">Je me suis concentré(e) sur les grandes idées, sans me perdre dans les détails</span></div>
+        <div class="check-item" onclick="toggleCheck(this)"><i class="ti ti-circle chk-icon"></i><span class="chk-text">J'ai parlé naturellement, sans lire de script</span></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function switchTab(id,btn){
+  document.querySelectorAll('.nav-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(t=>t.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  btn.classList.add('active');
+}
+
+let current=0;
+function moveCarousel(dir){
+  goToSlide(Math.max(0,Math.min(2,current+dir)));
+}
+function goToSlide(n){
+  current=n;
+  document.getElementById('carousel-track').style.transform='translateX(-'+current+'00%)';
+  [0,1,2].forEach(i=>{
+    document.getElementById('dot-'+i).className='dot'+(i===current?' active':'');
+  });
+  document.getElementById('prev-btn').disabled=current===0;
+  document.getElementById('next-btn').disabled=current===2;
+}
+
+const phases=[
+  {title:'Phase 1 — Lecture & préparation',label:'15 min · phase 1',duration:15*60,content:'Lisez attentivement le texte ci-dessus. Identifiez le sujet, la thèse, les contre-arguments. Préparez votre opinion avec un exemple concret. S\'il vous reste du temps, passez mentalement en revue les grandes idées.',ph:[1,0]},
+  {title:'Phase 2 — Discussion avec le jury',label:'15 min · phase 2',duration:15*60,content:'Le jury vous demande d\'abord : « Tell us what you understood from the text. » Présentez vos points principaux à voix haute, puis répondez aux questions. Défendez votre opinion avec des exemples personnels ou professionnels.',ph:[2,1]}
+];
+let currentPhase=-1,timerInterval=null,remaining=0,paused=false;
+
+function startSim(){
+  currentPhase=0;
+  document.getElementById('checklist-section').style.display='none';
+  showPhase();
+}
+function renderTimer(){
+  const m=Math.floor(remaining/60),s=remaining%60;
+  document.getElementById('timer-display').textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s;
+}
+function tick(){
+  if(remaining<=0){clearInterval(timerInterval);currentPhase++;showPhase();return;}
+  remaining--;renderTimer();
+}
+function showPhase(){
+  if(currentPhase>=phases.length){endSim();return;}
+  const p=phases[currentPhase];
+  clearInterval(timerInterval);paused=false;remaining=p.duration;
+  document.getElementById('sim-title').textContent=p.title;
+  document.getElementById('timer-label').textContent=p.label;
+  renderTimer();
+  document.getElementById('sim-content').innerHTML='<div class="q-label">Instructions</div><div class="q-text">'+p.content+'</div>';
+  document.getElementById('ph1').className='phase-seg'+(p.ph[0]===2?' done':p.ph[0]===1?' active':'');
+  document.getElementById('ph2').className='phase-seg'+(p.ph[1]===2?' done':p.ph[1]===1?' active':'');
+  const isLast=currentPhase===phases.length-1;
+  document.getElementById('sim-controls').innerHTML=
+    '<button class="sim-btn primary" onclick="pauseResume()" id="pause-btn"><i class="ti ti-player-pause"></i> Pause</button>'+
+    (isLast
+      ?'<button class="sim-btn" onclick="endSim()"><i class="ti ti-check"></i> Terminer</button>'
+      :'<button class="sim-btn" onclick="skipPhase()"><i class="ti ti-skip-forward"></i> Phase suivante</button>');
+  timerInterval=setInterval(tick,1000);
+}
+function pauseResume(){
+  if(paused){
+    timerInterval=setInterval(tick,1000);
+    document.getElementById('pause-btn').innerHTML='<i class="ti ti-player-pause"></i> Pause';
+    paused=false;
+  } else {
+    clearInterval(timerInterval);
+    document.getElementById('pause-btn').innerHTML='<i class="ti ti-player-play"></i> Reprendre';
+    paused=true;
+  }
+}
+function skipPhase(){currentPhase++;showPhase();}
+function endSim(){
+  clearInterval(timerInterval);
+  document.getElementById('sim-title').textContent='Simulation terminée';
+  document.getElementById('timer-display').textContent='✓';
+  document.getElementById('timer-label').textContent='terminé';
+  document.getElementById('ph1').className='phase-seg done';
+  document.getElementById('ph2').className='phase-seg done';
+  document.getElementById('sim-content').innerHTML='<div class="q-label">Résultat</div><div class="q-text">Bravo ! Complétez votre auto-évaluation ci-dessous pour identifier vos points forts et ce que vous pouvez encore améliorer.</div>';
+  document.getElementById('sim-controls').innerHTML='<button class="sim-btn" onclick="startSim()"><i class="ti ti-refresh"></i> Recommencer</button>';
+  document.getElementById('checklist-section').style.display='block';
+}
+function toggleCheck(el){
+  el.classList.toggle('checked');
+  el.querySelector('.chk-icon').className='ti '+(el.classList.contains('checked')?'ti-circle-check':'ti-circle')+' chk-icon';
+  const total=document.querySelectorAll('.check-item').length;
+  const done=document.querySelectorAll('.check-item.checked').length;
+  document.getElementById('check-progress').style.width=Math.round(done/total*100)+'%';
+}
+</script>
+</body>
+</html>
